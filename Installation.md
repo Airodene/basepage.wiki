@@ -6,5 +6,3 @@ So first, after downloading, you will have a ZIP file, within which will be a fo
 # PHP usage
 
 If you wish to use PHP on your website, like on the [DashDodge](http://www.dashdodge.ga/) website for example, simply change the .HTML file extension to .PHP
-
-> > > BasePage <<<
